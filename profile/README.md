@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/badge/WALLHACK-7C4DFF?style=for-the-badge">
   <img src="https://img.shields.io/badge/PROFILES-FF00D4?style=for-the-badge">
 </p>
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/00fa05ed-6e12-46f3-8541-e6a41576a420" />
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/6dc9a688-a209-49d2-ac58-efcfe52f55fe" />
 
 <h2 align="center">✦ ONE PANEL // EVERY ADVANTAGE ✦</h2>
 
